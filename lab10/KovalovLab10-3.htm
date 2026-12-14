@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №10 (Grid Layout) - Ковальов А.</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html, body {
+            height: 100%;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #1F2937;
+        }
+        .wrapper {
+            display: grid;
+            min-height: 100vh;
+            padding: 3px;
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(7, minmax(75px, auto));
+            grid-template-areas:
+                "blue"
+                "cyan"
+                "gray"
+                "red"
+                "green"
+                "yellow"
+                "footer";
+        }
+        .box {
+            border: 1px solid #E5E7EB;
+            margin: 3px;
+            padding: 12px;
+            color: #FFFFFF;
+            font-weight: bold;
+            font-size: 14px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        .bg-blue { background-color: #5B8FD9; grid-area: blue; }
+        .bg-cyan { background-color: #5BC0DE; grid-area: cyan; }
+        .bg-gray { background-color: #D87A7A; grid-area: gray; }
+        .bg-red { background-color: #E04B4A; grid-area: red; }
+        .bg-green { background-color: #2ECC71; grid-area: green; }
+        .bg-yellow { background-color: #E6A13C; grid-area: yellow; }
+        .bg-footer { background-color: #4B5563; grid-area: footer; }
+
+        @media (min-width: 500px) {
+            .wrapper {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: auto;
+                grid-template-areas:
+                    "blue blue"
+                    "cyan gray"
+                    "red green"
+                    "yellow yellow"
+                    "footer footer";
+            }
+        }
+
+        @media (min-width: 750px) {
+            .wrapper {
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                grid-template-rows: 1.2fr 1.2fr 1.3fr 1fr;
+                grid-template-areas:
+                    "blue blue cyan yellow"
+                    "gray gray gray yellow"
+                    "red red green yellow"
+                    "footer footer footer footer";
+            }
+        }
+
+        @media (min-width: 950px) {
+            .wrapper {
+                grid-template-columns: 1.3fr 1.35fr 1.35fr 1fr;
+                grid-template-rows: 1.2fr 1.1fr 1.3fr 1fr;
+                grid-template-areas:
+                    "blue blue blue yellow"
+                    "cyan gray gray yellow"
+                    "cyan red green yellow"
+                    "footer footer footer footer";
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .wrapper {
+                grid-template-columns: 1.4fr 1.6fr 1.6fr 0.9fr;
+                grid-template-rows: 1.2fr 1fr 1.4fr 0.9fr;
+                grid-template-areas:
+                    "blue blue blue yellow"
+                    "cyan gray gray yellow"
+                    "cyan red green yellow"
+                    "footer footer footer footer";
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="box bg-blue">Header (Grid Layout)</div>
+        <div class="box bg-cyan">Sidebar Left</div>
+        <div class="box bg-gray">Banner / Top Content</div>
+        <div class="box bg-red">Block 1</div>
+        <div class="box bg-green">Block 2</div>
+        <div class="box bg-yellow">Right Aside</div>
+        <div class="box bg-footer">Footer &bull; Студент групи 301-ТН Ковальов А.</div>
+    </div>
+
+</body>
+</html>

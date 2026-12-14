@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №10 (Float) - Ковальов А.</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html, body {
+            height: 100%;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #1F2937;
+        }
+        .wrapper {
+            width: 100%;
+            min-height: 100vh;
+            padding: 3px;
+            overflow: hidden;
+        }
+        .box {
+            border: 1px solid #E5E7EB;
+            margin: 3px;
+            padding: 12px;
+            color: #FFFFFF;
+            font-weight: bold;
+            font-size: 14px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        .bg-blue { background-color: #5B8FD9; }
+        .bg-cyan { background-color: #5BC0DE; }
+        .bg-gray { background-color: #D87A7A; }
+        .bg-red { background-color: #E04B4A; }
+        .bg-green { background-color: #2ECC71; }
+        .bg-yellow { background-color: #E6A13C; }
+        .bg-footer { background-color: #4B5563; }
+
+        .left-zone, .right-zone, .top-row, .mid-row, .mid-left, .mid-right, .sub-row {
+            width: 100%;
+        }
+
+        .left-zone { float: left; width: 100%; }
+        .right-zone { float: left; width: 100%; }
+        .box-blue { height: 90px; }
+        .box-cyan { height: 90px; }
+        .box-gray { height: 90px; }
+        .box-red { height: 110px; }
+        .box-green { height: 110px; }
+        .box-yellow { height: 100px; }
+        .box-footer { clear: both; height: 60px; }
+
+        @media (min-width: 500px) {
+            .box-cyan { float: left; width: calc(50% - 6px); }
+            .box-gray { float: left; width: calc(50% - 6px); }
+            .box-red { float: left; width: calc(50% - 6px); }
+            .box-green { float: left; width: calc(50% - 6px); }
+        }
+
+        @media (min-width: 750px) {
+            .left-zone { float: left; width: 78%; }
+            .right-zone { float: left; width: 22%; }
+            .box-blue { float: left; width: calc(50% - 6px); height: 22vh; }
+            .box-cyan { float: left; width: calc(50% - 6px); height: 22vh; }
+            .box-gray { float: none; width: calc(100% - 6px); height: 20vh; }
+            .box-red { float: left; width: calc(50% - 6px); height: 34vh; }
+            .box-green { float: left; width: calc(50% - 6px); height: 34vh; }
+            .box-yellow { height: calc(76vh + 12px); }
+            .box-footer { height: calc(24vh - 24px); }
+        }
+
+        @media (min-width: 950px) {
+            .left-zone { width: 82%; }
+            .right-zone { width: 18%; }
+            .box-blue { width: calc(100% - 6px); height: 22vh; }
+            .mid-left { float: left; width: 32%; }
+            .mid-right { float: left; width: 68%; }
+            .box-cyan { width: calc(100% - 6px); height: calc(54vh + 6px); }
+            .box-gray { width: calc(100% - 6px); height: 24vh; }
+            .box-red { width: calc(50% - 6px); height: 30vh; }
+            .box-green { width: calc(50% - 6px); height: 30vh; }
+            .box-yellow { height: calc(76vh + 12px); }
+            .box-footer { height: calc(24vh - 24px); }
+        }
+
+        @media (min-width: 1200px) {
+            .left-zone { width: 85%; }
+            .right-zone { width: 15%; }
+            .mid-left { width: 28%; }
+            .mid-right { width: 72%; }
+            .box-blue { height: 24vh; }
+            .box-cyan { height: calc(54vh + 6px); }
+            .box-gray { height: 22vh; }
+            .box-red { height: 32vh; }
+            .box-green { height: 32vh; }
+            .box-yellow { height: calc(78vh + 12px); }
+            .box-footer { height: calc(22vh - 24px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="left-zone">
+            <div class="box bg-blue box-blue">Header (Float)</div>
+            <div class="mid-row">
+                <div class="mid-left">
+                    <div class="box bg-cyan box-cyan">Sidebar Left</div>
+                </div>
+                <div class="mid-right">
+                    <div class="box bg-gray box-gray">Banner / Top Content</div>
+                    <div class="sub-row">
+                        <div class="box bg-red box-red">Block 1</div>
+                        <div class="box bg-green box-green">Block 2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right-zone">
+            <div class="box bg-yellow box-yellow">Right Aside</div>
+        </div>
+        <div class="box bg-footer box-footer">
+            Footer &bull; Студент групи 301-ТН Ковальов А.
+        </div>
+    </div>
+
+</body>
+</html>
