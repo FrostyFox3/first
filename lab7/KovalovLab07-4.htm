@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 (Завдання 3) - Ковальов А.</title>
+</head>
+<body bgcolor="#121417" text="#E4E6EB">
+
+    <font face="Segoe UI, Arial, sans-serif">
+
+        <h1 align="center">Оформлення замовлення на товар</h1>
+        <h2>Завдання 3. Форма для замовлення товарів із вибором способу оплати та додаткової інформації</h2>
+        <hr color="#2C313A">
+
+        <form action="#" method="post">
+            <table border="1" bordercolor="#2C313A" cellpadding="10" cellspacing="0" width="680" align="center" bgcolor="#181C24">
+                <tr>
+                    <td width="42%"><b>Номер банківського рахунку:</b></td>
+                    <td><input type="text" name="bank_account" size="38" maxlength="29" placeholder="UA000000000000000000000000000"></td>
+                </tr>
+                <tr>
+                    <td><b>Особистий номер користувача:</b></td>
+                    <td><input type="text" name="personal_id" size="38" maxlength="15" placeholder="Введіть ваш ID клієнта"></td>
+                </tr>
+                <tr>
+                    <td><b>Список товарів:</b><br><small>(оберіть один або декілька товарів)</small></td>
+                    <td>
+                        <label><input type="checkbox" name="product_laptop" value="yes"> Ноутбук для програмування — 32 500 грн</label><br>
+                        <label><input type="checkbox" name="product_tablet" value="yes"> Графічний планшет із пером — 6 800 грн</label><br>
+                        <label><input type="checkbox" name="product_keyboard" value="yes"> Механічна клавіатура — 3 200 грн</label><br>
+                        <label><input type="checkbox" name="product_mouse" value="yes"> Бездротова оптична миша — 1 450 грн</label><br>
+                        <label><input type="checkbox" name="product_monitor" value="yes"> Монітор 27" IPS FullHD — 8 900 грн</label><br>
+                        <label><input type="checkbox" name="product_headset" value="yes"> Ігрова гарнітура з мікрофоном — 2 600 грн</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Вид оплати:</b></td>
+                    <td>
+                        <label><input type="radio" name="payment_type" value="cash"> Готівковий розрахунок</label><br>
+                        <label><input type="radio" name="payment_type" value="cashless" checked> Безготівковий розрахунок</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Додаткова інформація при відповіді:</b></td>
+                    <td>
+                        <label><input type="checkbox" name="info_balance" value="yes" checked> Дані про залишки на рахунку</label><br>
+                        <label><input type="checkbox" name="info_payments" value="yes"> Список останніх виплат по рахунку</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Довільні коментарі користувача:</b></td>
+                    <td>
+                        <textarea name="comments" rows="4" cols="38" placeholder="Вкажіть побажання щодо доставки або комплектації..."></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Оформити замовлення"> &nbsp;&nbsp;
+                        <input type="reset" value="Скинути дані">
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <hr color="#2C313A">
+        <p align="right">
+            <i><u>Студент групи 301-ТН &nbsp; Ковальов А.</u></i>
+        </p>
+
+    </font>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №7 (Завдання 1) - Ковальов А.</title>
+</head>
+<body bgcolor="#121417" text="#E4E6EB">
+
+    <font face="Segoe UI, Arial, sans-serif">
+
+        <h1 align="center">Лабораторна робота №7</h1>
+        <h2>Завдання 1. Створення HTML-форми з використанням основних елементів керування</h2>
+        <hr color="#2C313A">
+
+        <form action="#" method="post">
+            <table border="1" bordercolor="#2C313A" cellpadding="10" cellspacing="0" width="650" align="center" bgcolor="#181C24">
+                <tr>
+                    <td width="40%"><b>Ім'я користувача (логін):</b></td>
+                    <td><input type="text" name="username" size="35" maxlength="30" placeholder="Введіть логін"></td>
+                </tr>
+                <tr>
+                    <td><b>Пароль доступу:</b></td>
+                    <td><input type="password" name="userpass" size="35" maxlength="20" placeholder="Введіть пароль"></td>
+                </tr>
+                <tr>
+                    <td><b>Курс навчання:</b></td>
+                    <td>
+                        <select name="course">
+                            <option value="1">1 курс</option>
+                            <option value="2">2 курс</option>
+                            <option value="3" selected>3 курс</option>
+                            <option value="4">4 курс</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Форма навчання:</b></td>
+                    <td>
+                        <input type="radio" name="study_form" value="day" checked> Денна<br>
+                        <input type="radio" name="study_form" value="extramural"> Заочна
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Обрані технології:</b></td>
+                    <td>
+                        <input type="checkbox" name="tech_html" value="yes" checked> HTML5 / CSS3<br>
+                        <input type="checkbox" name="tech_js" value="yes"> JavaScript<br>
+                        <input type="checkbox" name="tech_py" value="yes" checked> Python / Flask
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Завантажити файл звіту:</b></td>
+                    <td><input type="file" name="report_file"></td>
+                </tr>
+                <tr>
+                    <td><b>Додаткові відомості:</b></td>
+                    <td>
+                        <textarea name="about" rows="4" cols="35" placeholder="Введіть короткий опис проєкту..."></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Відправити дані"> &nbsp;
+                        <input type="reset" value="Очистити форму"> &nbsp;
+                        <input type="button" value="Перевірити" onclick="alert('Усі поля заповнено коректно!')">
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <hr color="#2C313A">
+        <p align="right">
+            <i><u>Студент групи 301-ТН &nbsp; Ковальов А.</u></i>
+        </p>
+
+    </font>
+
+</body>
+</html>
