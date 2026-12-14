@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №4 (Завдання 4.2) - Ковальов А.</title>
+</head>
+<body bgcolor="#121417" text="#FFFFFF">
+
+    <font face="Segoe UI, Arial, sans-serif">
+
+        <h1 align="center">Вертикальні рядки, що біжать</h1>
+        <hr color="#2C313A">
+
+        <table width="100%" border="1" bordercolor="#2C313A" cellpadding="8" cellspacing="4">
+            <tr align="center">
+                <th width="20%">1. Коливання<br>(alternate)</th>
+                <th width="20%">2. Знизу вгору<br>(scroll, up)</th>
+                <th width="20%">3. Згори донизу із зупинкою<br>(slide, down)</th>
+                <th width="20%">4а. Малий інтервал<br>(scrolldelay="60")</th>
+                <th width="20%">4б. Великий інтервал<br>(scrolldelay="220")</th>
+            </tr>
+            <tr align="center">
+
+                <td bgcolor="#1E3A8A">
+                    <marquee direction="up" behavior="alternate" height="320">
+                        <center>
+                            <img src="../lab3/emblem.jpeg" width="90" height="90" border="1" alt="Емблема"><br><br>
+                            <b>Група 301-ТН</b><br>
+                            Коливання вгору-вниз
+                        </center>
+                    </marquee>
+                </td>
+
+                <td bgcolor="#065F46">
+                    <marquee direction="up" behavior="scroll" height="320">
+                        <center>
+                            <img src="../lab3/photo1.jpeg" width="120" height="75" border="1" alt="Фото 1"><br><br>
+                            <img src="../lab3/photo2.jpeg" width="120" height="75" border="1" alt="Фото 2"><br><br>
+                            <img src="../lab3/photo3.jpeg" width="120" height="75" border="1" alt="Фото 3">
+                        </center>
+                    </marquee>
+                </td>
+
+                <td bgcolor="#7C2D12">
+                    <marquee direction="down" behavior="slide" height="320">
+                        <center>
+                            <img src="../lab3/photo1.jpeg" width="110" height="68" border="1" alt="Фото 1"><br><br>
+                            <img src="../lab3/photo2.jpeg" width="110" height="68" border="1" alt="Фото 2"><br><br>
+                            <img src="../lab3/photo3.jpeg" width="110" height="68" border="1" alt="Фото 3">
+                        </center>
+                    </marquee>
+                </td>
+
+                <td bgcolor="#4C1D95">
+                    <marquee direction="up" behavior="scroll" scrolldelay="60" scrollamount="6" height="320">
+                        <center>
+                            <b>Швидкий режим</b><br><br>
+                            scrolldelay="60"<br><br>
+                            Комп’ютерні науки<br>
+                            301-ТН
+                        </center>
+                    </marquee>
+                </td>
+
+                <td bgcolor="#831843">
+                    <marquee direction="up" behavior="scroll" scrolldelay="220" scrollamount="4" height="320">
+                        <center>
+                            <b>Повільний режим</b><br><br>
+                            scrolldelay="220"<br><br>
+                            Веб-програмування<br>
+                            та веб-дизайн
+                        </center>
+                    </marquee>
+                </td>
+
+            </tr>
+        </table>
+
+        <hr color="#2C313A">
+        <p align="right">
+            <i><u>Студент групи 301-ТН &nbsp; Ковальов А.</u></i>
+        </p>
+
+    </font>
+
+</body>
+</html>
